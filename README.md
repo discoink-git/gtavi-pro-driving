@@ -1,4 +1,4 @@
-# Pro Driving - One hand driving (GTA VI — VISE)
+# Pro Driving - One hand steering (GTA VI — VISE)
 
 **Version:** 1.0.0  
 **Target Build:** GTA VI 1.0.2.1  
@@ -40,4 +40,4 @@ Extract both folders from `pro-driving-v1.0.zip` into your VISE runner directory
 ## Changelog
 
 ### v1.0.0
-- Initial release of **Pro Driving - One hand driving** with native one-handed / arm-on-window driving, First-Person unlock, rain restriction removal, broad vehicle support, zero UI, and full compatibility with held items and Infinite Cigarette.
+- Initial release of **Pro Driving - One hand steering** with native one-handed / arm-on-window driving, First-Person unlock, rain restriction removal, broad vehicle support, zero UI, and full compatibility with held items and Infinite Cigarette.
