@@ -1,4 +1,4 @@
-# Relaxed Driving Hands (GTA VI — VISE)
+# Pro Driving - One hand driving (GTA VI — VISE)
 
 **Version:** 1.0.0  
 **Target Build:** GTA VI 1.0.2.1  
@@ -17,7 +17,7 @@ Drive like a local in Leonida — **100% native one-handed / relaxed driving ani
 
 ## Installation
 
-Extract both folders from `relaxed-driving-v1.0.zip` into your VISE runner directory:
+Extract both folders from `pro-driving-v1.0.zip` into your VISE runner directory:
 - `plugins/relaxed_driving.asi` → `<runner_dir>/plugins/relaxed_driving.asi`
 - `scripts/relaxed_driving.luau` → `<runner_dir>/scripts/relaxed_driving.luau`
 
@@ -40,4 +40,4 @@ Extract both folders from `relaxed-driving-v1.0.zip` into your VISE runner direc
 ## Changelog
 
 ### v1.0.0
-- Initial release with native one-handed / arm-on-window driving, First-Person unlock, rain restriction removal, broad vehicle support, zero UI, and full compatibility with held items and Infinite Cigarette.
+- Initial release of **Pro Driving - One hand driving** with native one-handed / arm-on-window driving, First-Person unlock, rain restriction removal, broad vehicle support, zero UI, and full compatibility with held items and Infinite Cigarette.
